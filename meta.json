@@ -1,0 +1,19 @@
+{
+  "flows": [
+    {"channel": "Meta", "ad": "Entrepreneurs, meet the last business card you’ll need", "headline": "The business card for Entrepreneurs", "paywall_opens_on": "Pro · Yearly, after Jordan Lee shares their details back", "note": "asks “Where do you meet the people who grow your business?”; trial timeline: Today, Days 1 to 7, Day 8"},
+    {"channel": "Meta", "ad": "Small Business Owners, meet the last business card you’ll need", "headline": "The business card for Small Business Owners", "paywall_opens_on": "Premium · Yearly, under their own card with the logo", "note": "asks “What kind of business do you run?”; “A card as polished as your studio”"},
+    {"channel": "Meta", "ad": "Senior Execs, meet the last business card you’ll need", "headline": "The business card for Senior Execs", "paywall_opens_on": "Pro · Yearly, after a first AI note", "note": "asks “After a busy event, what slips first?”; proof first: 4.9 from 134K ratings on the App Store and a five-star review"}
+  ],
+  "prices": {"yearly": "$199.00", "monthly": "$22.49", "premium_yearly": "$87.99", "trial": "1 week", "source": "US App Store listing, In-App Purchases (Blinq Pro - Annual, Blinq Pro - Monthly, Blinq Premium - Annual); 1 week free from their recorded paywall"},
+  "today": {"text": "every install meets “Share your business card”, four form screens, “Create your account to save your card”, then the same “Pick your plan” with Pro preselected", "source": "audit_frames"},
+  "asks": ["Where do you meet the people who grow your business?", "What kind of business do you run?", "After a busy event, what slips first?"],
+  "paywall": {"headline": "Turn every pitch night into leads", "uses_answers": true},
+  "rebuild": "each Meta audience ad opens its own first launch: the ad’s own line, one question, a first win before the price, a paywall that names their job, and the account asked for last",
+  "ideas": [
+    {"n": 1, "title": "Open on the audience the ad named", "screen": "Arrive", "outcome": "CR +5–10%"},
+    {"n": 2, "title": "A first win for their job, before the price", "screen": "First win", "outcome": "CR +10–15%"},
+    {"n": 3, "title": "Ask for the account after the card", "screen": "Account", "outcome": "CR +5–10% · ARPU +10–17%"},
+    {"n": 4, "title": "Name their job on the paywall, open on the plan that fits", "screen": "Paywall", "outcome": "CR +10–20%"},
+    {"n": 5, "title": "Put your 4.9 stars next to the button", "screen": "Paywall", "outcome": "CR +5–10%"}
+  ]
+}
